@@ -22,7 +22,7 @@ categories: [فیلم]
 - `کارگردان` : پیتر فارلی (Peter Farrelly)
 - `نویسنده` : پیتر گمبل (Peter Gamble)
 - `ستارگان` : آنتونی ایپولیتو (Anthony Ippolito)، آناسوفیا راب (AnnaSophia Robb)، پی.جی. برن (P.J. Byrne)، تابی کبل (Toby Kebbell)، جی دوپلاس (Jay Duplass)، تریسی لتس (Tracy Letts)، مت دیلون (Matt Dillon)، استفن جیمز (Stephan James)
-- `امتیاز` : ؟/10
+- `امتیاز` : 7/10
 - `به دیگران توصیه می‌کنم` : بله
 - `دوباره می‌بینم` : بله
 - `کشور` : آمریکا، استرالیا
@@ -30,4 +30,4 @@ categories: [فیلم]
 
 ## اطلاعات
 [IMDb](https://www.imdb.com/title/tt11995650/)  
-[Wikipedia](https://en.wikipedia.org/wiki/I_Play_Rocky)
+[Rotten Tomatoes](https://www.rottentomatoes.com/m/i_play_rocky)
